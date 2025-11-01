@@ -1,0 +1,36 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    double a, b;
+    char emel;
+
+    cout << "Birinci ededi daxil et: ";
+    cin >> a;
+    cout << "Emel (+, -, *, /): ";
+    cin >> emel;
+    cout << "Ikinci ededi daxil et: ";
+    cin >> b;
+
+    double netice;
+
+    if (emel == '+') netice = a + b;
+    else if (emel == '-') netice = a - b;
+    else if (emel == '*') netice = a * b;
+    else if (emel == '/') {
+        if (b != 0)
+            netice = a / b;
+        else {
+            cout << "Sifira bolmek olmaz!" << endl;
+            return 0;
+        }
+    }
+    else {
+        cout << "Yanlis emel daxil edildi!" << endl;
+        return 0;
+    }
+
+    cout << "Netice: " << netice << endl;
+
+    return 0;
+}
